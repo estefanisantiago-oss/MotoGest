@@ -1,8 +1,11 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { Registromi } from './components/registromi/registromi';
+
+
 
 @Component({
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, Registromi],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
@@ -10,3 +13,4 @@ import { RouterOutlet } from '@angular/router';
 export class App {
   protected readonly title = signal('MotoGest');
 }
+
