@@ -1,10 +1,39 @@
-<p-menubar [model]="items">
-<ng-template #start>
-    <a routerLink="/" class="logo">MotoGest</a>
-</ng-template>
-<ng-template #item let-item>
-    <a [routerLink]="item.routerLink" class="p-menubar-item-link">
-    <span>{{ item.label }}</span>
-    </a>
-</ng-template>
-</p-menubar>
+
+<header id="navigation" class="p-navigation">
+  <div class="p-navigation__row--25-75">
+
+    <div class="p-navigation__banner">
+
+      <div class="p-navigation__tagged-logo">
+        <a class="p-navigation__link" routerLink="/Prueba">
+          <span class="p-navigation__logo-title">MotoGest</span>
+        </a>
+      </div>
+
+    </div>
+
+    <nav class="p-navigation__nav" aria-label="Navegación principal">
+
+      <ul class="p-navigation__items">
+
+        <li class="p-navigation__item">
+          <a class="p-navigation__link" routerLink="/Prueba"  >Inicio</a>
+        </li>
+
+        <li class="p-navigation__item">
+          <a class="p-navigation__link" routerLink="/Vehiculos"  >Vehículos</a>
+        </li>
+
+        <li class="p-navigation__item">
+          <a class="p-navigation__link" routerLink="/asignacion"  >Asignación</a>
+        </li>
+
+        <li class="p-navigation__item">
+          <a class="p-navigation__link" routerLink="/mantenimiento"  > Mantenimiento </a>
+        </li>
+
+      </ul>
+    </nav>
+
+  </div>
+</header>
